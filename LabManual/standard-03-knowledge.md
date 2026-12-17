@@ -55,7 +55,6 @@
    - `ClaimId`、`ExpenseTitle`、`ExpenseType`、`ExpenseStatus`: 1行テキスト - テキスト
    - `ExpenseDate`、`SubmissionDate`、`ApprovedDate`: 日付と時刻 - 日付のみ
    - `AmountRequestedJPY`、`AmountApprovedJPY`: 通貨
-   - `ApprovedDate`: 選択肢
 
 1. 右上に表示されている **[保存して終了]** を選び、確認画面が出た場合も**[保存して終了]**します。
 

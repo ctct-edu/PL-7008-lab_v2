@@ -15,7 +15,7 @@
 | 01 | [働く人のルール案内エージェントを作成する](LabManual/standard-01-create-agents.md) | 約45分 |
 | 02 | [トピックと変数による会話の制御](LabManual/standard-02-manage-topics.md) | 約45分 |
 | 03 | [ナレッジの追加と回答の確認](LabManual/standard-03-knowledge.md) | 約45分 |
-| 04 | [ワークフローをツールとして使用](LabManual/standard-04-workflow-tools.md) | 約45分 |
+| 04 | [ワークフローをツールとして使用](LabManual/standard-04-workflow-tools.md) | 約60分 |
 
 ## 演習用ファイル
 
@@ -23,7 +23,6 @@
 
 - 演習03：[経費規程](Allfiles/Expenses_Policy_ja.pdf)、[経費申請データ（Excel）](Allfiles/Expenses_sample.xlsx)
 - 演習04：[運用タスク（Excel）](Allfiles/Operations_tasks.xlsx)
-- [サンプルデータの定義](Allfiles/README.md)
 
 GitHubでファイルをダウンロードする場合は、ファイルを開いて **Download raw file** を選択します。一式を取得する場合は、リポジトリの **Code → Download ZIP** を選択します。
 
